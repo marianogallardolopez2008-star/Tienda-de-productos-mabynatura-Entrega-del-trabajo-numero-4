@@ -1,0 +1,164 @@
+/* reset de css*/
+/* fixed,STICKY */
+ *{
+    margin:0 ; /*hacia fuera de la caja*/
+    padding :0; /*hacia dentro de la caja*/
+    box-sizing: border-box;
+ }
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+/* Fixed = burbujas tipo flotante de wpp
+Sticky = navs para que nos persigan cuando scrolleamos*/
+ /*font-family: "Oswald", sans-serif;*/
+ /*justify-content:center; eje principal*/
+ /*align-items:center; eje secundario*/
+ /* ==========================
+   ESTILOS GENERALES
+========================== */
+
+ 
+header{
+    padding: 0 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+body{
+    background-color:#A893B4;
+  font-family:"Oswald",sans-serif;
+  
+}
+
+/* ==========================
+   TÍTULOS Y PÁRRAFOS
+========================== */
+h1{ 
+    
+   font-size: 3.5rem;
+   font-weight: 700;
+    color:#741A31;
+   
+}
+p{
+    color: #FAFAFF;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+h2{
+    color: #47315E;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+/* ==========================
+   NAVEGACIÓN
+========================== */
+header nav ul li {  
+    list-style: none;
+}
+.nav-decoracion {
+    text-decoration: none;
+    color: #0C080A;
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 5px;
+    border: 2px solid #0C080A;
+    border-radius: 20px;
+}
+.parrafodetitulo-diferenciado{
+    font-size: 2rem;
+    font-weight: 450;
+}
+.nav-decoracion2 {
+    display: flex;
+    gap: 20px;
+    text-decoration: none;
+    color: #0C080A;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+/* ==========================
+   FOOTER
+========================== */
+
+.copi-decoracion{
+    color: #741A31;
+    font-size:  1.5rem;;
+    font-weight: 400
+    
+}
+/* ==========================
+   PÁRRAFOS ESPECIALES
+========================== */
+.parrafo-diferenciado{
+    color: #FAFAFF;
+    font-size:  1.5rem;;
+    font-weight: 400; 
+}
+
+.parrafodetitulo-diferenciado{
+    font-size: 2rem;
+    font-weight: 450;
+}
+header nav ul{
+    display: flex;
+    gap: 40px ;
+}
+.img-home{
+    height: 120px;
+    width: auto;
+}
+footer{
+    padding: 0 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;    
+    font-size: 1rem;
+   
+}
+.titulo-diferente{
+    font-size: 3.5rem;
+   font-weight: 700;
+    color:#0C080A;
+
+}
+footer nav ul{
+
+
+    display: flex;
+    gap: 20px;
+}
+.presentacion-index {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+}
+.servicios-index {
+    display: grid;
+    grid-template-areas:
+    "contenido"
+    "imagen";
+    gap: 2rem;
+    padding: 40px;
+    
+} 
+    
+
+.servicios-contenido {
+grid-area: contenido;
+}
+.servicios-index figure{
+    grid-area: imagen;
+}
+@media (min-width: 1024px) {
+
+    .servicios-index {
+        grid-template-areas:
+            "contenido imagen";
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
